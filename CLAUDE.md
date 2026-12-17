@@ -13,6 +13,7 @@ Guidance for Claude when working in this repository.
 - Build: `mvn clean package`
 - Test: `mvn test`
 - Run: `java -jar target/maven-demo-1.0.0-SNAPSHOT.jar`
+- Publish: CI (`.github/workflows/ci.yml`, job `publish`) runs `mvn deploy` to GitHub Packages on every push to `main`. Local `mvn deploy` needs `GITHUB_TOKEN` set (PAT with `write:packages`); `~/.m2/settings.xml` server id `github` reads it.
 
 ## Conventions
 
