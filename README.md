@@ -1,5 +1,7 @@
 # maven-demo
 
+[![CI](https://github.com/balajimnp/maven-demo/actions/workflows/ci.yml/badge.svg)](https://github.com/balajimnp/maven-demo/actions/workflows/ci.yml)
+
 Starter Maven project (Java 21, JUnit 5).
 
 ## Structure
